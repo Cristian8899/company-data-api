@@ -1,0 +1,40 @@
+{
+  "name": "company-data-api",
+  "version": "1.0.0",
+  "description": "Company data extraction, indexing, and matching API",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node --watch server.js",
+    "start": "node server.js",
+    "crawl": "node scripts/crawl-websites.js",
+    "merge": "node scripts/merge-company-data.js",
+    "index": "node scripts/index-companies.js",
+    "analyze": "node scripts/analyze-results.js",
+    "evaluate": "node scripts/evaluate-api.js",
+    "lint": "standard",
+    "format": "standard --fix"
+  },
+  "keywords": [
+    "nodejs",
+    "express",
+    "elasticsearch",
+    "web-scraping",
+    "company-matching"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@elastic/elasticsearch": "^8.17.0",
+    "axios": "^1.8.4",
+    "cheerio": "^1.0.0",
+    "csv-parse": "^5.6.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "libphonenumber-js": "^1.11.18",
+    "p-limit": "^6.2.0"
+  },
+  "devDependencies": {
+    "standard": "^17.1.2"
+  }
+}
